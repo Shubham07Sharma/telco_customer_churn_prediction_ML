@@ -109,7 +109,7 @@ streamlit run app/app.py
 ## 👤 Author
 
 **Shubham Sharma** 
-*Aspiring Data Analyst | Python · SQL · Power BI*
+*Aspiring Data Analyst*
 <br>
 📧 Email: sharmashubham7204@gmail.com
 <br>
